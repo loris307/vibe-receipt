@@ -25,7 +25,7 @@ jobs:
         os: [ubuntu-latest, macos-latest]
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       # pnpm/action-setup picks up the version pinned in package.json (packageManager).
       - name: Setup pnpm
