@@ -37,7 +37,7 @@ jobs:
       # runtime floor users get. The smoke step at the end swaps to Node
       # 20.19.4 so we actually verify the engines claim instead of trusting it.
       - name: Setup Node 22 (toolchain)
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: 22.13.0
           cache: pnpm
@@ -58,7 +58,7 @@ jobs:
         run: pnpm build
 
       - name: Setup Node 20.19.4 (engines.node floor)
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: 20.19.4
 
